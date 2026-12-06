@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>World edition for Sunday, 6 December 2026</title>
+<defs>
+  <clipPath id="sea"><rect x="32" y="146" width="960" height="457"/></clipPath>
+  <g id="light"><path d="M0 0 Q-8 -7 0 -18 Q8 -7 0 0" fill="#ffc479"/><rect x="-4" y="3" width="8" height="15" rx="2" fill="#fff1c9"/></g>
+</defs>
+<rect width="1024" height="1024" fill="#f8f3e9"/>
+<g fill="#123033" font-family="Lato, sans-serif">
+<text x="32" y="40" font-weight="bold" font-size="20" letter-spacing="3">SUNDAY  /  WORLD EDITION</text>
+<path d="M32 55 H992" stroke="#123033" stroke-width="3"/>
+<text x="29" y="124" font-size="75" font-family="DejaVu Serif" font-weight="bold">6 December 2026</text>
+</g>
+<g clip-path="url(#sea)">
+<rect x="32" y="146" width="960" height="457" fill="#123f49"/>
+<circle cx="880" cy="235" r="65" fill="#e7ad70"/>
+<path d="M32 421 Q205 383 390 418 T740 371 Q874 301 1000 322 V620 H32" fill="#326875"/>
+<path d="M32 458 Q220 401 399 450 T754 402 Q884 328 1010 352" fill="none" stroke="#8ab3b1" stroke-width="3"/>
+<path d="M32 498 Q224 436 420 480 T770 434 Q901 354 1010 380 V620 H32" fill="#638d90"/>
+<path d="M32 537 Q218 463 434 513 T811 449 Q926 384 1010 409 V620 H32" fill="#e1c5a5" stroke="#f9ebce" stroke-width="8"/>
+<path d="M32 574 Q229 502 432 551 T833 491 Q927 424 1010 447 V620 H32" fill="#233e40"/>
+<g>
+<use xlink:href="#light" x="135" y="571"/><use xlink:href="#light" x="201" y="555"/><use xlink:href="#light" x="238" y="563"/><use xlink:href="#light" x="314" y="551"/><use xlink:href="#light" x="366" y="560"/><use xlink:href="#light" x="443" y="572"/><use xlink:href="#light" x="493" y="578"/><use xlink:href="#light" x="573" y="575"/><use xlink:href="#light" x="641" y="564"/><use xlink:href="#light" x="696" y="551"/><use xlink:href="#light" x="744" y="531"/><use xlink:href="#light" x="809" y="513"/><use xlink:href="#light" x="855" y="489"/><use xlink:href="#light" x="907" y="468"/><use xlink:href="#light" x="962" y="457"/>
+</g>
+<g font-family="Lato" fill="#fff3dc"><text x="64" y="202" font-size="23" font-weight="bold" letter-spacing="4">SYDNEY  /  AUSTRALIA</text>
+<text x="60" y="289" font-family="DejaVu Serif" font-weight="bold" font-size="67">Bondi remembers</text>
+<text x="64" y="342" font-size="31">Thousands gather on the beach to remember</text><text x="64" y="382" font-size="31">those killed at last year’s Hanukkah celebration.</text></g>
+</g>
+<g font-family="Lato" fill="#193d41">
+<path d="M32 641 H992 M32 959 H992" stroke="#193d41" stroke-width="3"/><path d="M510 665 V932" stroke="#bcbbb0" stroke-width="2"/>
+<text x="34" y="694" font-size="23" letter-spacing="3" font-weight="bold" fill="#9e452f">GAZA  /  MIDDLE EAST</text>
+<text x="34" y="755" font-size="42" font-weight="bold">Israel reports death</text><text x="34" y="809" font-size="42" font-weight="bold">of Hamas commander</text>
+<text x="34" y="862" font-size="26">The Israeli military says an overnight</text><text x="34" y="898" font-size="26">strike killed military chief Nafez Sabih.</text>
+<text x="538" y="694" font-size="23" letter-spacing="3" font-weight="bold" fill="#9e452f">ABU DHABI  /  MOTORSPORT</text>
+<text x="538" y="755" font-size="42" font-weight="bold">Ireland’s first</text><text x="538" y="809" font-size="42" font-weight="bold">Formula 2 champion</text>
+<text x="538" y="862" font-size="26">Alex Dunne clinches the title with</text><text x="538" y="898" font-size="26">a podium finish in the feature race.</text>
+<text x="32" y="996" font-size="21">Reporting from BBC News and BBC Sport</text><text x="992" y="996" font-size="21" text-anchor="end">6 DEC 2026   /   12:00 UTC EDITION</text>
+</g></svg>
